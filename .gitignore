@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Editors and systems
+.idea/
+.DS_Store
+settings.local.json
+# .vscode/mcp.json is shared: it declares the MCP server
+.vscode/*
+!.vscode/mcp.json

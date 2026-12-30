@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "store-readmodels-ro": {
+      "command": "./.venv/bin/python",
+      "args": [
+        "mcp_readmodels_ro.py"
+      ],
+      "env": {
+        "DB_HOST": "127.0.0.1",
+        "DB_PORT": "15432",
+        "DB_NAME": "shop",
+        "DB_RO_USER": "agent_ro",
+        "DB_RO_PASS": "ro_pass"
+      }
+    }
+  }
+}

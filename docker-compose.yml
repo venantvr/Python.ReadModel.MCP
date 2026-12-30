@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: store-readmodels
+    environment:
+      POSTGRES_DB: shop
+      POSTGRES_PASSWORD: root
+    ports:
+      - "127.0.0.1:15432:5432"
+    volumes:
+      - ./init:/docker-entrypoint-initdb.d:ro
+    healthcheck: # -h: only answers once the init/ scripts are finished
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-d", "shop"]
+      interval: 2s
+      retries: 30
